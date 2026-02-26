@@ -38,13 +38,13 @@ export const Contact = () => {
   };
 
   return (
-    <section id="contact" className="py-24 bg-bg-page">
+    <section id="contact" className="py-24 bg-white">
       <div className="container mx-auto px-6 lg:px-12">
         <div className="text-center mb-16">
-          <h2 className="heading-2 mb-6 text-brand-primary">
+          <h2 className="heading-2 mb-6">
             KONTAKTUJTE NÁS
           </h2>
-          <p className="body-medium text-white max-w-3xl mx-auto">
+          <p className="body-medium text-text-secondary max-w-3xl mx-auto">
             Nezávazná kalkulace zdarma • Rychlé jednání • Profesionální přístup
           </p>
         </div>
@@ -53,7 +53,7 @@ export const Contact = () => {
           {/* Contact Info */}
           <div className="space-y-8">
             <div>
-              <h3 className="heading-4 text-white mb-8">
+              <h3 className="heading-4 mb-8">
                 Spojte se s námi
               </h3>
               <p className="body-medium text-text-secondary mb-8">
@@ -62,12 +62,12 @@ export const Contact = () => {
             </div>
 
             <div className="space-y-6">
-              <div className="flex items-start gap-4 p-6 bg-bg-card border border-border-medium rounded-lg transition-all duration-300 hover:border-brand-primary">
+              <div className="flex items-start gap-4 p-6 bg-bg-page border border-border-light rounded-lg transition-all duration-300 hover:border-brand-primary">
                 <div className="bg-brand-primary/10 p-3 rounded-lg shrink-0">
                   <Phone className="text-brand-primary" size={24} />
                 </div>
                 <div>
-                  <div className="caption text-text-secondary mb-1">Telefon</div>
+                  <div className="caption mb-1">Telefon</div>
                   <a 
                     href={`tel:${companyInfo.phone.replace(/\s/g, '')}`}
                     className="heading-6 text-brand-primary hover:text-brand-hover transition-colors"
@@ -77,12 +77,12 @@ export const Contact = () => {
                 </div>
               </div>
 
-              <div className="flex items-start gap-4 p-6 bg-bg-card border border-border-medium rounded-lg transition-all duration-300 hover:border-brand-primary">
+              <div className="flex items-start gap-4 p-6 bg-bg-page border border-border-light rounded-lg transition-all duration-300 hover:border-brand-primary">
                 <div className="bg-brand-primary/10 p-3 rounded-lg shrink-0">
                   <Mail className="text-brand-primary" size={24} />
                 </div>
                 <div>
-                  <div className="caption text-text-secondary mb-1">Email</div>
+                  <div className="caption mb-1">Email</div>
                   <a 
                     href={`mailto:${companyInfo.email}`}
                     className="heading-6 text-brand-primary hover:text-brand-hover transition-colors break-all"
@@ -92,13 +92,13 @@ export const Contact = () => {
                 </div>
               </div>
 
-              <div className="flex items-start gap-4 p-6 bg-bg-card border border-border-medium rounded-lg transition-all duration-300 hover:border-brand-primary">
+              <div className="flex items-start gap-4 p-6 bg-bg-page border border-border-light rounded-lg transition-all duration-300 hover:border-brand-primary">
                 <div className="bg-brand-primary/10 p-3 rounded-lg shrink-0">
                   <MapPin className="text-brand-primary" size={24} />
                 </div>
                 <div>
-                  <div className="caption text-text-secondary mb-1">Adresa</div>
-                  <div className="heading-6 text-white">
+                  <div className="caption mb-1">Adresa</div>
+                  <div className="heading-6">
                     {companyInfo.address}
                   </div>
                 </div>
@@ -107,13 +107,13 @@ export const Contact = () => {
           </div>
 
           {/* Contact Form */}
-          <div className="bg-bg-card border border-border-medium rounded-lg p-8">
-            <h3 className="heading-5 text-white mb-6">
+          <div className="bg-bg-page border border-border-light rounded-lg p-8">
+            <h3 className="heading-5 mb-6">
               Pošlete nám poptávku
             </h3>
             <form onSubmit={handleSubmit} className="space-y-6">
               <div>
-                <label htmlFor="name" className="caption text-text-secondary mb-2 block">
+                <label htmlFor="name" className="caption mb-2 block">
                   Jméno a příjmení *
                 </label>
                 <Input
@@ -123,13 +123,13 @@ export const Contact = () => {
                   required
                   value={formData.name}
                   onChange={handleChange}
-                  className="bg-bg-page border-border-medium text-white focus:border-brand-primary"
+                  className="bg-white border-border-medium focus:border-brand-primary"
                   placeholder="Vaše jméno"
                 />
               </div>
 
               <div>
-                <label htmlFor="email" className="caption text-text-secondary mb-2 block">
+                <label htmlFor="email" className="caption mb-2 block">
                   Email *
                 </label>
                 <Input
@@ -139,13 +139,13 @@ export const Contact = () => {
                   required
                   value={formData.email}
                   onChange={handleChange}
-                  className="bg-bg-page border-border-medium text-white focus:border-brand-primary"
+                  className="bg-white border-border-medium focus:border-brand-primary"
                   placeholder="vas@email.cz"
                 />
               </div>
 
               <div>
-                <label htmlFor="phone" className="caption text-text-secondary mb-2 block">
+                <label htmlFor="phone" className="caption mb-2 block">
                   Telefon
                 </label>
                 <Input
@@ -154,13 +154,13 @@ export const Contact = () => {
                   type="tel"
                   value={formData.phone}
                   onChange={handleChange}
-                  className="bg-bg-page border-border-medium text-white focus:border-brand-primary"
+                  className="bg-white border-border-medium focus:border-brand-primary"
                   placeholder="Vaše telefonní číslo"
                 />
               </div>
 
               <div>
-                <label htmlFor="message" className="caption text-text-secondary mb-2 block">
+                <label htmlFor="message" className="caption mb-2 block">
                   Zpráva *
                 </label>
                 <Textarea
@@ -170,7 +170,7 @@ export const Contact = () => {
                   value={formData.message}
                   onChange={handleChange}
                   rows={5}
-                  className="bg-bg-page border-border-medium text-white focus:border-brand-primary resize-none"
+                  className="bg-white border-border-medium focus:border-brand-primary resize-none"
                   placeholder="Popište nám váš projekt..."
                 />
               </div>
@@ -182,7 +182,7 @@ export const Contact = () => {
                 Odeslat poptávku
               </Button>
 
-              <p className="caption text-text-secondary text-center">
+              <p className="caption text-center">
                 * Povinná pole
               </p>
             </form>

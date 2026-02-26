@@ -5,7 +5,7 @@ export const Footer = () => {
   const currentYear = new Date().getFullYear();
 
   return (
-    <footer className="bg-bg-card border-t border-border-medium py-12">
+    <footer className="bg-bg-page border-t border-border-light py-12">
       <div className="container mx-auto px-6 lg:px-12">
         <div className="grid grid-cols-1 md:grid-cols-3 gap-8 mb-8">
           <div>
@@ -20,7 +20,7 @@ export const Footer = () => {
           </div>
 
           <div>
-            <h4 className="heading-6 text-white mb-4">Kontakt</h4>
+            <h4 className="heading-6 mb-4">Kontakt</h4>
             <div className="space-y-2">
               <p className="body-small text-text-secondary">
                 📧 {companyInfo.email}
@@ -35,7 +35,7 @@ export const Footer = () => {
           </div>
 
           <div>
-            <h4 className="heading-6 text-white mb-4">Navigace</h4>
+            <h4 className="heading-6 mb-4">Navigace</h4>
             <div className="space-y-2">
               <button 
                 onClick={() => document.getElementById('home').scrollIntoView({ behavior: 'smooth' })}
@@ -65,8 +65,8 @@ export const Footer = () => {
           </div>
         </div>
 
-        <div className="border-t border-border-medium pt-8 text-center">
-          <p className="caption text-text-secondary">
+        <div className="border-t border-border-light pt-8 text-center">
+          <p className="caption">
             © {currentYear} VM Projekty & Stavby. Všechna práva vyhrazena.
           </p>
         </div>
