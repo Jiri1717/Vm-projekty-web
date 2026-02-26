@@ -9,8 +9,8 @@ export const Footer = () => {
       <div className="container mx-auto px-6 lg:px-12">
         <div className="grid grid-cols-1 md:grid-cols-3 gap-8 mb-8">
           <div>
-            <div className="text-brand-primary font-black text-2xl mb-2 tracking-tight">
-              VM PROJEKTY & STAVBY
+            <div className="font-black text-2xl mb-2 tracking-tight">
+              <span style={{ color: '#dc143c' }}>VM</span> <span className="text-white">PROJEKTY & STAVBY</span>
             </div>
             <p className="body-small text-text-secondary">
               {companyInfo.tagline}

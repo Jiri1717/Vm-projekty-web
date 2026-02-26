@@ -33,7 +33,7 @@ export const Header = () => {
             className="flex items-center gap-3 hover:opacity-80 transition-opacity"
           >
             <div className="flex items-center gap-2">
-              <span className="text-brand-primary font-black text-3xl tracking-tight logo-vm">
+              <span className="font-black text-3xl tracking-tight logo-vm" style={{ color: '#dc143c' }}>
                 VM
               </span>
               <span className="hidden sm:inline text-white font-black text-xl leading-tight logo-text">
