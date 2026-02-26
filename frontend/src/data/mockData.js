@@ -1,7 +1,7 @@
 // Mock data pro VM Projekty & Stavby
 
 export const companyInfo = {
-  name: "VM Projekty & Stavby",
+  name: "VM Projekty & Stavby s.r.o.",
   tagline: "Výstavba rodinných domů v Brně a okolí",
   description: "Specializujeme se na kompletní výstavbu rodinných domů a rekonstrukce.",
   email: "vmprojektyastavby@gmail.com",

@@ -36,9 +36,12 @@ export const Header = () => {
               <span className="font-black text-3xl tracking-tight logo-vm" style={{ color: '#dc143c' }}>
                 VM
               </span>
-              <span className="hidden sm:inline text-white font-black text-xl leading-tight logo-text">
-                PROJEKTY & STAVBY
-              </span>
+              <div className="hidden sm:block">
+                <span className="text-white font-black text-xl leading-tight logo-text block">
+                  PROJEKTY & STAVBY
+                </span>
+                <span className="text-text-secondary text-xs font-semibold">s.r.o.</span>
+              </div>
             </div>
           </button>
 

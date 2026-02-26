@@ -12,6 +12,7 @@ export const Footer = () => {
             <div className="font-black text-2xl mb-2 tracking-tight">
               <span style={{ color: '#dc143c' }}>VM</span> <span className="text-white">PROJEKTY & STAVBY</span>
             </div>
+            <div className="text-text-secondary text-sm font-semibold mb-2">s.r.o.</div>
             <p className="body-small text-text-secondary">
               {companyInfo.tagline}
             </p>
