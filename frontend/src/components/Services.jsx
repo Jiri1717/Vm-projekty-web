@@ -32,8 +32,8 @@ export const Services = () => {
                 className="bg-bg-card border border-border-light p-8 transition-all duration-300 hover:border-brand-primary hover:shadow-xl hover:-translate-y-1"
               >
                 <div className="flex items-start gap-6">
-                  <div className="bg-brand-primary/10 p-4 rounded-lg shrink-0">
-                    <IconComponent className="text-brand-primary" size={32} />
+                  <div className="bg-red-50 p-4 rounded-lg shrink-0 border border-red-100">
+                    <IconComponent className="text-brand-primary" size={36} strokeWidth={2.5} />
                   </div>
                   <div>
                     <h3 className="heading-5 text-brand-primary mb-4">
