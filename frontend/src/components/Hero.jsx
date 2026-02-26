@@ -25,14 +25,14 @@ export const Hero = () => {
       <div className="container mx-auto px-6 lg:px-12 relative z-10">
         <div className="hero-content max-w-4xl">
           <h1 className="hero-title mb-8">
-            KOMPLETNÍ STAVEBNÍ SLUŽBY V BRNĚ
+            VÝSTAVBA RODINNÝCH DOMŮ V BRNĚ
           </h1>
           <p className="body-large mb-8 max-w-2xl">
-            Hledáte spolehlivou partu odborníků pro kompletní rekonstrukci nebo stavbu?
+            Hledáte spolehlivou partu odborníků pro stavbu vašeho vysněného rodinného domu?
           </p>
           <p className="body-medium mb-12 text-white max-w-2xl">
-            Jsme tu pro vás. Nabízíme široké spektrum stavebních služeb od menších úprav 
-            až po kompletní realizace.
+            Jsme tu pro vás. Specializujeme se na kompletní výstavbu rodinných domů, 
+            rekonstrukce a stavební úpravy od základů až po dokončovací práce.
           </p>
           <div className="flex flex-col sm:flex-row gap-4">
             <Button 
