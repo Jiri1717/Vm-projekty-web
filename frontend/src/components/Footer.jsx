@@ -10,7 +10,7 @@ export const Footer = () => {
         <div className="grid grid-cols-1 md:grid-cols-3 gap-8 mb-8">
           <div>
             <div className="text-brand-primary font-bold text-2xl mb-2">
-              VM Projekty a Stavby
+              VM Projekty & Stavby
             </div>
             <p className="body-small text-text-secondary">
               {companyInfo.tagline}

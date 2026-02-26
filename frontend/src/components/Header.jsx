@@ -35,13 +35,8 @@ export const Header = () => {
             <div className="text-brand-primary font-bold text-2xl tracking-tight">
               VM
             </div>
-            <div className="hidden sm:block">
-              <div className="text-white font-semibold text-lg leading-tight">
-                Projekty a Stavby
-              </div>
-              <div className="text-text-secondary text-xs uppercase tracking-wider">
-                Brno a okolí
-              </div>
+            <div className="hidden sm:block text-white font-semibold text-lg leading-tight">
+              Projekty & Stavby
             </div>
           </button>
 
