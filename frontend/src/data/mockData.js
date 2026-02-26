@@ -82,10 +82,9 @@ export const whyUs = [
 ];
 
 export const images = {
-  hero: "https://images.pexels.com/photos/164558/pexels-photo-164558.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+  hero: "https://images.unsplash.com/photo-1703967620345-a9d07d7dabd2?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA0MTJ8MHwxfHNlYXJjaHwxfHxtb2Rlcm4lMjBob3VzZSUyMGV2ZW5pbmd8ZW58MHx8fHwxNzcyMDg1OTk4fDA&ixlib=rb-4.1.0&q=85",
   construction: "https://images.pexels.com/photos/534220/pexels-photo-534220.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
-  equipment: "https://images.unsplash.com/photo-1710883734889-5a0b8ab6bfcf",
-  house1: "https://images.pexels.com/photos/534228/pexels-photo-534228.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
-  house2: "https://images.unsplash.com/photo-1710883727434-01c65fc14c76",
-  logo: "https://customer-assets.emergentagent.com/job_brno-rekonstrukce/artifacts/dfjksq3p_logo-VMstavby.jpg"
+  equipment: "https://images.unsplash.com/photo-1683372101362-2efc3e75650e?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAxODF8MHwxfHNlYXJjaHwzfHxyZXNpZGVudGlhbCUyMGNvbnN0cnVjdGlvbnxlbnwwfHx8fDE3NzIwODYwMDF8MA&ixlib=rb-4.1.0&q=85",
+  house1: "https://images.unsplash.com/photo-1702777669080-c98adfc700fe?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA0MTJ8MHwxfHNlYXJjaHwzfHxtb2Rlcm4lMjBob3VzZSUyMGV2ZW5pbmd8ZW58MHx8fHwxNzcyMDg1OTk4fDA&ixlib=rb-4.1.0&q=85",
+  house2: "https://images.unsplash.com/photo-1565031094342-7a1ea4eda63e?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA0MTJ8MHwxfHNlYXJjaHwyfHxtb2Rlcm4lMjBob3VzZSUyMGV2ZW5pbmd8ZW58MHx8fHwxNzcyMDg1OTk4fDA&ixlib=rb-4.1.0&q=85"
 };
