@@ -36,7 +36,7 @@ export const Header = () => {
             <img 
               src={images.logo} 
               alt="VM Projekty & Stavby" 
-              className="h-14 w-auto object-contain"
+              className="h-14 w-auto object-contain logo-blend"
             />
           </button>
 

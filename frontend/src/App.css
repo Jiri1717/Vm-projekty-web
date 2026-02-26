@@ -236,6 +236,12 @@ body {
   z-index: 1;
 }
 
+/* Logo blend mode - removes white background */
+.logo-blend {
+  mix-blend-mode: multiply;
+  filter: brightness(1.1) contrast(1.1);
+}
+
 /* Mobile Responsive */
 @media (max-width: 767px) {
   .hero-section {
