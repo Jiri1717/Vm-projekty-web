@@ -1,0 +1,56 @@
+import React from 'react';
+import { Button } from './ui/button';
+import { images } from '../data/mockData';
+import { ArrowRight } from 'lucide-react';
+
+export const Hero = () => {
+  const scrollToContact = () => {
+    const element = document.getElementById('contact');
+    if (element) {
+      element.scrollIntoView({ behavior: 'smooth' });
+    }
+  };
+
+  return (
+    <section id="home" className="hero-section">
+      <div className="hero-background">
+        <img 
+          src={images.hero} 
+          alt="Stavební projekty" 
+          className="hero-image"
+        />
+        <div className="hero-overlay"></div>
+      </div>
+      
+      <div className="container mx-auto px-6 lg:px-12 relative z-10">
+        <div className="hero-content max-w-4xl">
+          <h1 className="hero-title mb-8">
+            KOMPLETNÍ STAVEBNÍ SLUŽBY V BRNĚ
+          </h1>
+          <p className="body-large mb-8 max-w-2xl">
+            Hledáte spolehlivou partu odborníků pro kompletní rekonstrukci nebo stavbu?
+          </p>
+          <p className="body-medium mb-12 text-white max-w-2xl">
+            Jsme tu pro vás. Nabízíme široké spektrum stavebních služeb od menších úprav 
+            až po kompletní realizace.
+          </p>
+          <div className="flex flex-col sm:flex-row gap-4">
+            <Button 
+              onClick={scrollToContact}
+              className="btn-primary text-lg px-8 py-6"
+            >
+              Nezávazná poptávka
+              <ArrowRight className="ml-2" size={20} />
+            </Button>
+            <Button 
+              onClick={() => document.getElementById('services').scrollIntoView({ behavior: 'smooth' })}
+              className="btn-secondary text-lg px-8 py-6"
+            >
+              Naše služby
+            </Button>
+          </div>
+        </div>
+      </div>
+    </section>
+  );
+};
