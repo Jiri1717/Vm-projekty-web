@@ -1,5 +1,5 @@
 import React from 'react';
-import { companyInfo } from '../data/mockData';
+import { companyInfo, images } from '../data/mockData';
 
 export const Footer = () => {
   const currentYear = new Date().getFullYear();
@@ -9,10 +9,11 @@ export const Footer = () => {
       <div className="container mx-auto px-6 lg:px-12">
         <div className="grid grid-cols-1 md:grid-cols-3 gap-8 mb-8">
           <div>
-            <div className="font-black text-2xl mb-2 tracking-tight">
-              <span style={{ color: '#dc143c' }}>VM</span> <span className="text-white">PROJEKTY & STAVBY</span>
-            </div>
-            <div className="text-text-secondary text-sm font-semibold mb-2">s.r.o.</div>
+            <img 
+              src={images.logo} 
+              alt="VM Projekty & Stavby" 
+              className="h-16 w-auto object-contain mb-4 logo-image"
+            />
             <p className="body-small text-text-secondary">
               {companyInfo.tagline}
             </p>

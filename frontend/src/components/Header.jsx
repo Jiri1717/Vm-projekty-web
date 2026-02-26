@@ -1,6 +1,7 @@
 import React, { useState, useEffect } from 'react';
 import { Menu, X } from 'lucide-react';
 import { Button } from './ui/button';
+import { images } from '../data/mockData';
 
 export const Header = () => {
   const [isScrolled, setIsScrolled] = useState(false);
@@ -30,19 +31,13 @@ export const Header = () => {
         <div className="flex items-center justify-between h-20">
           <button 
             onClick={() => scrollToSection('home')}
-            className="flex items-center gap-3 hover:opacity-80 transition-opacity"
+            className="hover:opacity-80 transition-opacity"
           >
-            <div className="flex items-center gap-2">
-              <span className="font-black text-3xl tracking-tight logo-vm" style={{ color: '#dc143c' }}>
-                VM
-              </span>
-              <div className="hidden sm:block">
-                <span className="text-white font-black text-xl leading-tight logo-text block">
-                  PROJEKTY & STAVBY
-                </span>
-                <span className="text-text-secondary text-xs font-semibold">s.r.o.</span>
-              </div>
-            </div>
+            <img 
+              src={images.logo} 
+              alt="VM Projekty & Stavby" 
+              className="h-16 w-auto object-contain logo-image"
+            />
           </button>
 
           {/* Desktop Navigation */}

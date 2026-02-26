@@ -86,5 +86,6 @@ export const images = {
   construction: "https://images.pexels.com/photos/534220/pexels-photo-534220.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
   equipment: "https://images.unsplash.com/photo-1683372101362-2efc3e75650e?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAxODF8MHwxfHNlYXJjaHwzfHxyZXNpZGVudGlhbCUyMGNvbnN0cnVjdGlvbnxlbnwwfHx8fDE3NzIwODYwMDF8MA&ixlib=rb-4.1.0&q=85",
   house1: "https://images.unsplash.com/photo-1613490493576-7fde63acd811?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAzNTl8MHwxfHNlYXJjaHwxfHxjb250ZW1wb3JhcnklMjBob3VzZXxlbnwwfHx8fDE3NzIwODc1NTB8MA&ixlib=rb-4.1.0&q=85",
-  house2: "https://images.pexels.com/photos/17174767/pexels-photo-17174767.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+  house2: "https://images.pexels.com/photos/17174767/pexels-photo-17174767.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+  logo: "https://customer-assets.emergentagent.com/job_brno-rekonstrukce/artifacts/g50od4p5_logo-VMstavby.png"
 };
