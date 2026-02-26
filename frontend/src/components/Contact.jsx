@@ -97,9 +97,9 @@ export const Contact = () => {
                   <MapPin className="text-brand-primary" size={24} />
                 </div>
                 <div>
-                  <div className="caption text-text-secondary mb-1">Působnost</div>
+                  <div className="caption text-text-secondary mb-1">Adresa</div>
                   <div className="heading-6 text-white">
-                    {companyInfo.location}
+                    {companyInfo.address}
                   </div>
                 </div>
               </div>

@@ -6,7 +6,8 @@ export const companyInfo = {
   description: "Specializujeme se na kompletní výstavbu rodinných domů a rekonstrukce.",
   email: "vmprojektyastavby@gmail.com",
   phone: "608 598 104",
-  location: "Brno a okolí"
+  location: "Brno a okolí",
+  address: "Nové sady 988/2, Staré Brno, 602 00 Brno"
 };
 
 export const services = [
