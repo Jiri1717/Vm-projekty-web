@@ -7,7 +7,9 @@ export const companyInfo = {
   email: "vmprojektyastavby@gmail.com",
   phone: "608 598 104",
   location: "Brno a okolí",
-  address: "Nové sady 988/2, Staré Brno, 602 00 Brno"
+  address: "Nové sady 988/2, Staré Brno, 602 00 Brno",
+  ico: "24045187",
+  dic: "CZ24045187"
 };
 
 export const services = [

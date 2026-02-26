@@ -29,7 +29,13 @@ export const Footer = () => {
                 📞 {companyInfo.phone}
               </p>
               <p className="body-small text-text-secondary">
-                📍 {companyInfo.location}
+                📍 {companyInfo.address}
+              </p>
+              <p className="body-small text-text-secondary mt-4">
+                IČO: {companyInfo.ico}
+              </p>
+              <p className="body-small text-text-secondary">
+                DIČ: {companyInfo.dic}
               </p>
             </div>
           </div>
