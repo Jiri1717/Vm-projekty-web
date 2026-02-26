@@ -236,7 +236,20 @@ body {
   z-index: 1;
 }
 
-/* Logo styling - dark background for white logo background */
+/* Logo styling */
+.logo-vm {
+  font-family: 'Inter', Arial, sans-serif;
+  font-weight: 900;
+  letter-spacing: -0.05em;
+}
+
+.logo-text {
+  font-family: 'Inter', Arial, sans-serif;
+  font-weight: 900;
+  letter-spacing: 0.02em;
+}
+
+/* Logo blend mode - removes white background */
 .logo-blend {
   background: rgba(26, 28, 27, 0.6);
   backdrop-filter: blur(8px);

@@ -32,11 +32,13 @@ export const Header = () => {
             onClick={() => scrollToSection('home')}
             className="flex items-center gap-3 hover:opacity-80 transition-opacity"
           >
-            <div className="text-brand-primary font-bold text-2xl tracking-tight">
-              VM
-            </div>
-            <div className="hidden sm:block text-white font-semibold text-lg leading-tight">
-              Projekty & Stavby
+            <div className="flex items-center gap-2">
+              <span className="text-brand-primary font-black text-3xl tracking-tight logo-vm">
+                VM
+              </span>
+              <span className="hidden sm:inline text-white font-black text-xl leading-tight logo-text">
+                PROJEKTY & STAVBY
+              </span>
             </div>
           </button>
 
