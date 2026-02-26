@@ -63,8 +63,8 @@ export const Contact = () => {
 
             <div className="space-y-6">
               <div className="flex items-start gap-4 p-6 bg-bg-page border border-border-light rounded-lg transition-all duration-300 hover:border-brand-primary">
-                <div className="bg-brand-primary/10 p-3 rounded-lg shrink-0">
-                  <Phone className="text-brand-primary" size={24} />
+                <div className="bg-red-50 p-3 rounded-lg shrink-0 border border-red-200">
+                  <Phone style={{ color: '#dc143c' }} size={24} strokeWidth={2.5} />
                 </div>
                 <div>
                   <div className="caption mb-1">Telefon</div>
@@ -78,8 +78,8 @@ export const Contact = () => {
               </div>
 
               <div className="flex items-start gap-4 p-6 bg-bg-page border border-border-light rounded-lg transition-all duration-300 hover:border-brand-primary">
-                <div className="bg-brand-primary/10 p-3 rounded-lg shrink-0">
-                  <Mail className="text-brand-primary" size={24} />
+                <div className="bg-red-50 p-3 rounded-lg shrink-0 border border-red-200">
+                  <Mail style={{ color: '#dc143c' }} size={24} strokeWidth={2.5} />
                 </div>
                 <div>
                   <div className="caption mb-1">Email</div>
@@ -93,8 +93,8 @@ export const Contact = () => {
               </div>
 
               <div className="flex items-start gap-4 p-6 bg-bg-page border border-border-light rounded-lg transition-all duration-300 hover:border-brand-primary">
-                <div className="bg-brand-primary/10 p-3 rounded-lg shrink-0">
-                  <MapPin className="text-brand-primary" size={24} />
+                <div className="bg-red-50 p-3 rounded-lg shrink-0 border border-red-200">
+                  <MapPin style={{ color: '#dc143c' }} size={24} strokeWidth={2.5} />
                 </div>
                 <div>
                   <div className="caption mb-1">Adresa</div>

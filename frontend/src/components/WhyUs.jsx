@@ -30,8 +30,8 @@ export const WhyUs = () => {
                 key={item.id}
                 className="text-center p-8 bg-white border border-border-light rounded-lg transition-all duration-300 hover:border-brand-primary hover:shadow-lg hover:-translate-y-2"
               >
-                <div className="inline-flex items-center justify-center w-20 h-20 bg-red-50 rounded-full mb-6 border-2 border-red-100">
-                  <IconComponent className="text-brand-primary" size={36} strokeWidth={2.5} />
+                <div className="inline-flex items-center justify-center w-20 h-20 bg-red-50 rounded-full mb-6 border-2 border-red-200">
+                  <IconComponent style={{ color: '#dc143c' }} size={36} strokeWidth={2.5} />
                 </div>
                 <h3 className="heading-6 text-brand-primary mb-3">
                   {item.title}
