@@ -11,13 +11,13 @@ const iconMap = {
 
 export const WhyUs = () => {
   return (
-    <section id="why-us" className="py-24 bg-bg-card">
+    <section id="why-us" className="py-24 bg-bg-page">
       <div className="container mx-auto px-6 lg:px-12">
         <div className="text-center mb-16">
-          <h2 className="heading-2 mb-6 text-brand-primary">
+          <h2 className="heading-2 mb-6">
             PROČ SI VYBRAT PRÁVĚ NÁS?
           </h2>
-          <p className="body-medium text-white max-w-3xl mx-auto">
+          <p className="body-medium text-text-secondary max-w-3xl mx-auto">
             Důvěřujte odborníkům – přestavíme, opravíme, postavíme
           </p>
         </div>
@@ -28,7 +28,7 @@ export const WhyUs = () => {
             return (
               <div 
                 key={item.id}
-                className="text-center p-8 bg-bg-page border border-border-medium rounded-lg transition-all duration-300 hover:border-brand-primary hover:shadow-lg hover:shadow-brand-primary/10 hover:-translate-y-2"
+                className="text-center p-8 bg-white border border-border-light rounded-lg transition-all duration-300 hover:border-brand-primary hover:shadow-lg hover:-translate-y-2"
               >
                 <div className="inline-flex items-center justify-center w-16 h-16 bg-brand-primary/10 rounded-full mb-6">
                   <IconComponent className="text-brand-primary" size={32} />

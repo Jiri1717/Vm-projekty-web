@@ -12,13 +12,13 @@ const iconMap = {
 
 export const Services = () => {
   return (
-    <section id="services" className="py-24 bg-bg-page">
+    <section id="services" className="py-24 bg-white">
       <div className="container mx-auto px-6 lg:px-12">
         <div className="text-center mb-16">
-          <h2 className="heading-2 mb-6 text-brand-primary">
+          <h2 className="heading-2 mb-6">
             NAŠE SLUŽBY
           </h2>
-          <p className="body-medium text-white max-w-3xl mx-auto">
+          <p className="body-medium text-text-secondary max-w-3xl mx-auto">
             Nabízíme široké spektrum stavebních služeb s důrazem na kvalitu a profesionalitu
           </p>
         </div>
@@ -29,7 +29,7 @@ export const Services = () => {
             return (
               <Card 
                 key={service.id}
-                className="bg-bg-card border border-border-medium p-8 transition-all duration-300 hover:border-brand-primary hover:shadow-xl hover:shadow-brand-primary/10 hover:-translate-y-1"
+                className="bg-bg-card border border-border-light p-8 transition-all duration-300 hover:border-brand-primary hover:shadow-xl hover:-translate-y-1"
               >
                 <div className="flex items-start gap-6">
                   <div className="bg-brand-primary/10 p-4 rounded-lg shrink-0">
