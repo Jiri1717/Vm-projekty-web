@@ -12,7 +12,7 @@ export const Footer = () => {
             <img 
               src={images.logo} 
               alt="VM Projekty & Stavby" 
-              className="h-16 w-auto object-contain mb-4 logo-image"
+              className="h-20 w-auto object-contain mb-4 logo-image"
             />
             <p className="body-small text-text-secondary">
               {companyInfo.tagline}
