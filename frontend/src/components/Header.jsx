@@ -37,7 +37,7 @@ export const Header = () => {
             </div>
             <div className="hidden sm:block">
               <div className="text-white font-semibold text-lg leading-tight">
-                Projekty & Stavby
+                Projekty a Stavby
               </div>
               <div className="text-text-secondary text-xs uppercase tracking-wider">
                 Brno a okolí
