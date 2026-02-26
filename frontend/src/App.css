@@ -1,27 +1,28 @@
-/* VM Projekty & Stavby - Custom Styles */
+/* VM Projekty & Stavby - Light Theme Custom Styles */
 
-/* Color Variables - Pixel Pushers Inspired */
+/* Color Variables - Light Theme */
 :root {
   /* Backgrounds */
-  --bg-page: #1a1c1b;
-  --bg-card: #302f2c;
-  --bg-light: #dfddd6;
+  --bg-page: #f8f9fa;
+  --bg-card: #ffffff;
+  --bg-light: #f0f0f0;
   
   /* Text Colors */
-  --text-primary: #d9fb06;
-  --text-secondary: #888680;
-  --text-muted: #302f2c;
-  --text-inverse: #1a1c1b;
+  --text-primary: #1a1c1b;
+  --text-secondary: #666666;
+  --text-muted: #999999;
+  --text-inverse: #ffffff;
   
   /* Borders */
-  --border-light: rgba(63, 72, 22, 0.5);
-  --border-medium: #3f4816;
-  --border-strong: #888680;
+  --border-light: #e0e0e0;
+  --border-medium: #d0d0d0;
+  --border-strong: #b0b0b0;
   
   /* Brand Colors */
-  --brand-primary: #d9fb06;
-  --brand-hover: rgba(217, 251, 6, 0.8);
-  --brand-active: rgba(217, 251, 6, 0.6);
+  --brand-primary: #dc143c;
+  --brand-hover: #b71c2f;
+  --brand-active: #9e1828;
+  --brand-accent: #dc143c;
 }
 
 /* Global Styles */
@@ -32,7 +33,7 @@
 body {
   font-family: 'Inter', Arial, sans-serif;
   background-color: var(--bg-page);
-  color: var(--text-secondary);
+  color: var(--text-primary);
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 }
@@ -43,9 +44,10 @@ body {
   font-weight: 900;
   font-size: clamp(3rem, 5vw + 1rem, 5rem);
   line-height: 1;
-  color: var(--text-primary);
+  color: var(--text-inverse);
   text-transform: uppercase;
   letter-spacing: -0.02em;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
 }
 
 .heading-2 {
@@ -55,6 +57,7 @@ body {
   line-height: 1.1;
   text-transform: uppercase;
   letter-spacing: -0.01em;
+  color: var(--brand-primary);
 }
 
 .heading-4 {
@@ -62,6 +65,7 @@ body {
   font-weight: 600;
   font-size: 1.5rem;
   line-height: 1.3;
+  color: var(--text-primary);
 }
 
 .heading-5 {
@@ -69,6 +73,7 @@ body {
   font-weight: 600;
   font-size: 1.25rem;
   line-height: 1.3;
+  color: var(--text-primary);
 }
 
 .heading-6 {
@@ -76,6 +81,7 @@ body {
   font-weight: 600;
   font-size: 1rem;
   line-height: 1.3;
+  color: var(--text-primary);
 }
 
 .body-large {
@@ -83,7 +89,8 @@ body {
   font-weight: 500;
   font-size: 1.25rem;
   line-height: 1.5;
-  color: var(--text-primary);
+  color: var(--text-inverse);
+  text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.3);
 }
 
 .body-medium {
@@ -91,6 +98,7 @@ body {
   font-weight: 500;
   font-size: 1.125rem;
   line-height: 1.6;
+  color: var(--text-primary);
 }
 
 .body-small {
@@ -98,6 +106,7 @@ body {
   font-weight: 500;
   font-size: 1rem;
   line-height: 1.5;
+  color: var(--text-secondary);
 }
 
 .caption {
@@ -107,6 +116,7 @@ body {
   line-height: 1.4;
   text-transform: uppercase;
   letter-spacing: 0.1em;
+  color: var(--text-muted);
 }
 
 /* Button Styles */
@@ -120,7 +130,7 @@ body {
   font-weight: 600;
   font-size: 1rem;
   cursor: pointer;
-  transition: transform 0.3s ease, opacity 0.3s ease;
+  transition: transform 0.3s ease, background-color 0.3s ease;
   min-height: 48px;
   text-decoration: none;
   display: inline-flex;
@@ -131,12 +141,13 @@ body {
 }
 
 .btn-primary:hover {
+  background: var(--brand-hover);
   transform: scale(1.03);
-  opacity: 0.9;
 }
 
 .btn-primary:active {
   transform: scale(0.98);
+  background: var(--brand-active);
 }
 
 .btn-secondary {
@@ -185,7 +196,7 @@ body {
 }
 
 .nav-link:hover {
-  color: var(--brand-hover);
+  color: var(--brand-primary);
   transform: translateY(-2px);
 }
 
@@ -222,8 +233,8 @@ body {
 }
 
 .hero-overlay {
-  opacity: 0.7;
-  background-image: linear-gradient(135deg, rgba(0, 0, 0, 0.85), rgba(26, 28, 27, 0.6));
+  opacity: 0.5;
+  background-image: linear-gradient(135deg, rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.3));
   width: 100%;
   height: 100%;
   position: absolute;
@@ -236,36 +247,9 @@ body {
   z-index: 1;
 }
 
-/* Logo image styling - removes black background and brightens gray text */
+/* Logo image styling */
 .logo-image {
-  mix-blend-mode: lighten;
-  filter: brightness(1.4) contrast(1.2);
-}
-
-/* Logo styling */
-.logo-vm {
-  font-family: 'Inter', Arial, sans-serif;
-  font-weight: 900;
-  letter-spacing: -0.05em;
-}
-
-.logo-text {
-  font-family: 'Inter', Arial, sans-serif;
-  font-weight: 900;
-  letter-spacing: 0.02em;
-}
-
-/* Logo blend mode - removes white background */
-.logo-blend {
-  background: rgba(26, 28, 27, 0.6);
-  backdrop-filter: blur(8px);
-  padding: 8px 16px;
-  border-radius: 8px;
-  transition: all 0.3s ease;
-}
-
-.logo-blend:hover {
-  background: rgba(26, 28, 27, 0.8);
+  filter: none;
 }
 
 /* Mobile Responsive */
