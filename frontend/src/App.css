@@ -236,10 +236,10 @@ body {
   z-index: 1;
 }
 
-/* Logo image styling - removes black background */
+/* Logo image styling - removes black background and brightens gray text */
 .logo-image {
   mix-blend-mode: lighten;
-  filter: brightness(1.1);
+  filter: brightness(1.4) contrast(1.2);
 }
 
 /* Logo styling */
