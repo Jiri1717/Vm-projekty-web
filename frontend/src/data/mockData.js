@@ -82,10 +82,10 @@ export const whyUs = [
 ];
 
 export const images = {
-  hero: "https://images.unsplash.com/photo-1593786267440-550458cc882a?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2Njl8MHwxfHNlYXJjaHwyfHxob3VzZSUyMGNvbnN0cnVjdGlvbnxlbnwwfHx8fDE3NzIwMjI2MzN8MA&ixlib=rb-4.1.0&q=85",
-  construction: "https://images.unsplash.com/photo-1508450859948-4e04fabaa4ea?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDQ2NDF8MHwxfHNlYXJjaHwyfHxidWlsZGluZyUyMGNvbnN0cnVjdGlvbnxlbnwwfHx8fDE3NzIwODUzODR8MA&ixlib=rb-4.1.0&q=85",
-  equipment: "https://images.unsplash.com/photo-1621511075938-f03482369feb?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDQ2NDF8MHwxfHNlYXJjaHwxfHxidWlsZGluZyUyMGNvbnN0cnVjdGlvbnxlbnwwfHx8fDE3NzIwODUzODR8MA&ixlib=rb-4.1.0&q=85",
-  renovation1: "https://images.pexels.com/photos/209266/pexels-photo-209266.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
-  renovation2: "https://images.pexels.com/photos/36065437/pexels-photo-36065437.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+  hero: "https://images.pexels.com/photos/164558/pexels-photo-164558.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+  construction: "https://images.pexels.com/photos/534220/pexels-photo-534220.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+  equipment: "https://images.unsplash.com/photo-1710883734889-5a0b8ab6bfcf",
+  house1: "https://images.pexels.com/photos/534228/pexels-photo-534228.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+  house2: "https://images.unsplash.com/photo-1710883727434-01c65fc14c76",
   logo: "https://customer-assets.emergentagent.com/job_brno-rekonstrukce/artifacts/dfjksq3p_logo-VMstavby.jpg"
 };
