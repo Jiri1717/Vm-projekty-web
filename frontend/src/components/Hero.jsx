@@ -31,7 +31,7 @@ export const Hero = () => {
             Hledáte spolehlivou partu odborníků pro stavbu vašeho vysněného rodinného domu?
           </p>
           <p className="body-medium mb-12 max-w-2xl" style={{ color: 'white', textShadow: '2px 2px 6px rgba(0, 0, 0, 0.8)' }}>
-            Jsme tu pro vás. Specializujeme se na kompletní výstavbu rodinných domů, 
+            Jsme tu pro vás. Specializujeme se na výstavbu rodinných domů, 
             rekonstrukce a stavební úpravy od základů až po dokončovací práce.
           </p>
           <div className="flex flex-col sm:flex-row gap-4">
