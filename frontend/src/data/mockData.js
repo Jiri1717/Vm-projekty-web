@@ -4,7 +4,7 @@ export const companyInfo = {
   name: "VM Projekty & Stavby s.r.o.",
   tagline: "Výstavba rodinných domů v Brně a okolí",
   description: "Specializujeme se na kompletní výstavbu rodinných domů a rekonstrukce.",
-  email: "vmprojektyastavby@gmail.com",
+  email: "info@vmprojektyastavby.cz",
   phone: "608 598 104",
   location: "Brno a okolí",
   address: "Nové sady 988/2, Staré Brno, 602 00 Brno",
